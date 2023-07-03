@@ -1,4 +1,4 @@
-# Tested colorisations
+The following colorisations have been tested. Others might also work. Just try and update this Wiki with your results.
 
 |Name & Version|Type|Status|tested by|Date|
 |---|---|---|---|---|
